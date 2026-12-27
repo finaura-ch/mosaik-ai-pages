@@ -1,0 +1,42 @@
+:root {
+  color-scheme: light;
+  color: #1e3037;
+  background: #f5f8f9;
+  font: 100%/1.62 system-ui, -apple-system, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: #075560; text-underline-offset: .18em; }
+a:focus-visible { outline: 3px solid #0d6873; outline-offset: 4px; }
+.wrap { width: min(67rem, calc(100% - 2.5rem)); margin-inline: auto; }
+.top, .foot { display: flex; align-items: baseline; gap: .9rem 2rem; justify-content: space-between; flex-wrap: wrap; }
+.top { padding-block: 1.4rem; border-bottom: 1px solid #c9d6da; }
+.brand { font-size: 1.25rem; font-weight: 740; text-decoration: none; color: inherit; }
+nav { display: flex; flex-wrap: wrap; gap: .55rem 1.4rem; }
+nav a { color: inherit; font-size: .95rem; }
+nav a[aria-current] { color: #075560; font-weight: 680; }
+.skip { position: absolute; top: .5rem; left: .75rem; background: #fff; padding: .6rem; z-index: 1; }
+.skip:not(:focus) { transform: translateY(-150%); }
+.hero { padding: clamp(3.1rem, 8vw, 6.4rem) 0 2.75rem; max-width: 52rem; }
+h1, h2 { line-height: 1.12; text-wrap: balance; }
+h1 { font-size: clamp(2.3rem, 6vw, 4.6rem); letter-spacing: -.055em; margin: 0 0 1.25rem; }
+h2 { font-size: clamp(1.2rem, 2.2vw, 1.5rem); letter-spacing: -.022em; }
+.hero p, .intro { max-width: 61ch; margin: 0; font-size: clamp(1.07rem, 1.5vw, 1.2rem); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; }
+.panel, .scope { background: #fff; border: 1px solid #cedcdf; border-radius: .85rem; padding: 1.25rem; }
+.panel h2, .scope h2 { margin: 0 0 .65rem; }
+.panel p:last-child, .scope p:last-child { margin-bottom: 0; }
+.scope { margin: 1.25rem 0 3rem; padding: 1.45rem; }
+.scope p { max-width: 73ch; }
+.legal { padding-block: clamp(2.75rem, 6vw, 4.4rem) 2.75rem; max-width: 50rem; }
+.legal h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); }
+.legal section { margin-top: 2.1rem; }
+.legal li { margin-block: .55rem; }
+.date { font-size: .9rem; color: #50666d; }
+.foot { border-top: 1px solid #c9d6da; padding-block: 1rem 1.65rem; font-size: .92rem; }
+.foot p { margin: 0; }
+@media print {
+  :root { background: #fff; color: #111; }
+  .top { display: none; }
+  .wrap { width: auto; }
+}
